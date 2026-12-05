@@ -1,0 +1,6 @@
+{
+  "name": "Atelier K — Skincare & Home Studio",
+  "description": "สตูดิโอสร้างคอนเทนต์สกินแคร์ ความงาม และของใช้ในบ้านสำหรับ TikTok Shop & Shopee พร้อมวิเคราะห์สินค้าจากรูปจริง สร้างบทพูด 10 วิ/20 วิ สไตล์ ASMR พรีเซนเตอร์ AI ชุดภาพโพสต์ขาย 11 สไตล์ และระบบตรวจคลิปตรงปก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
